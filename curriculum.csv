@@ -1,0 +1,201 @@
+week,dates,track,read,topic,task
+1,1 Jan - 7 Jan 2027,01-econometrics,"Gujarati Intro, 1; Wooldridge/Heiss 1","Nature of econometrics, classical methodology, types of data","Set up R and Python; load cross-section, time-series and panel data"
+1,1 Jan - 7 Jan 2027,02-quant-finance,"Kelliher 2, 7; Tsay 1","Financial instruments; simple and log returns, stylized facts",Daily log returns with quantmod and yfinance
+1,1 Jan - 7 Jan 2027,03-machine-learning,ISLR 1-2,"Statistical learning: prediction, inference, bias-variance",K-NN vs linear fit
+1,1 Jan - 7 Jan 2027,04-deep-learning,Chollet 1,What deep learning is; history,Install Keras in R and Python
+2,8 Jan - 14 Jan 2027,01-econometrics,Gujarati 1-3; Wooldridge/Heiss 2,"Simple regression: stochastic error, OLS mechanics, fitted values, residuals, numerical properties (proofs)",lm() and statsmodels OLS on wage data; verify residual properties
+2,8 Jan - 14 Jan 2027,02-quant-finance,Tsay 1; Kelliher 8.2,"Skewness, kurtosis, normality tests",Jarque-Bera and QQ-plots
+2,8 Jan - 14 Jan 2027,03-machine-learning,ISLR 3.1-3.2,Linear regression as a learning method,Regression diagnostics
+2,8 Jan - 14 Jan 2027,04-deep-learning,Chollet 2,"Tensors, tensor operations, gradient descent",Gradient descent in NumPy
+3,15 Jan - 21 Jan 2027,01-econometrics,Gujarati 3; Wooldridge/Heiss 2,"CLRM assumptions, standard errors, Gauss-Markov theorem and proof, R-squared",Monte Carlo demonstration of unbiasedness and minimum variance
+3,15 Jan - 21 Jan 2027,02-quant-finance,Tsay 2; Kelliher 4.1-4.3,"Autocorrelation, market efficiency, forecasting vs replication",ACF/PACF of S&P 500 returns
+3,15 Jan - 21 Jan 2027,03-machine-learning,ISLR 3.3-3.6,"Qualitative predictors, interactions, KNN regression","Residuals, leverage, VIF"
+3,15 Jan - 21 Jan 2027,04-deep-learning,Chollet 3,"Keras and TensorFlow: layers, compile, fit",First Sequential model
+4,22 Jan - 28 Jan 2027,01-econometrics,Gujarati 4-5 (App. 4A),"Normal linear model (CNLRM), normality tests, maximum likelihood, confidence intervals for coefficients and variance",Code the ML estimator; build both intervals by hand
+4,22 Jan - 28 Jan 2027,02-quant-finance,"Hilpisch PfF 5, 8; Kelliher 5-7",Financial time series in Python; collecting and cleaning data,Clean OHLCV data with pandas
+4,22 Jan - 28 Jan 2027,03-machine-learning,ISLR 4.1-4.3,Logistic regression,Default data
+4,22 Jan - 28 Jan 2027,04-deep-learning,Chollet 4,Binary classification,IMDB sentiment
+5,29 Jan - 4 Feb 2027,01-econometrics,Gujarati 5,"Hypothesis tests (interval, significance, p-value), ANOVA, prediction, evaluating results",anova() and prediction intervals
+5,29 Jan - 4 Feb 2027,02-quant-finance,Tsay 4; Hull 23,Volatility clustering: visual and statistical evidence,Rolling volatility and EWMA
+5,29 Jan - 4 Feb 2027,03-machine-learning,ISLR 4.4-4.6,"LDA, QDA, naive Bayes, GLMs",Compare four classifiers
+5,29 Jan - 4 Feb 2027,04-deep-learning,Chollet 4 (cont.),Multiclass classification and scalar regression,Reuters and Boston housing
+6,5 Feb - 11 Feb 2027,01-econometrics,Gujarati 6; Wooldridge/Heiss 6,"Functional forms: log-log, log-linear, linear-log, reciprocal; choosing a form",Fit and compare all forms on one dataset
+6,5 Feb - 11 Feb 2027,02-quant-finance,Tsay 7; Hull 22; Kelliher 21.1-21.2,Value at Risk and historical simulation,Historical VaR on a portfolio
+6,5 Feb - 11 Feb 2027,03-machine-learning,ISLR 5.1,Cross-validation,"k-fold by hand, then caret and scikit-learn"
+6,5 Feb - 11 Feb 2027,04-deep-learning,Chollet 5.1-5.2,Generalization and evaluation protocols,Train/validation/test discipline
+7,12 Feb - 18 Feb 2027,01-econometrics,"Gujarati 7, App. C; Wooldridge 3, App. E","Multiple regression: matrix OLS, interpretation, variance, omitted variable bias, adjusted R-squared",Matrix OLS from scratch on housing prices
+7,12 Feb - 18 Feb 2027,02-quant-finance,Tsay 7; Kelliher 21.3,Parametric VaR: normal and Student t,Fitted-t VaR
+7,12 Feb - 18 Feb 2027,03-machine-learning,ISLR 5.2,Bootstrap,Bootstrap standard errors
+7,12 Feb - 18 Feb 2027,04-deep-learning,Chollet 5.3-5.4,Improving fit and generalization; dropout,L2 and dropout
+8,19 Feb - 25 Feb 2027,01-econometrics,"Gujarati 7.10, 8; Wooldridge/Heiss 4, 6","Individual and overall tests, equality of coefficients, polynomials, the R-squared trap","t, F and Wald tests; quadratic model"
+8,19 Feb - 25 Feb 2027,02-quant-finance,Hull 22; Kelliher 21.2-21.4,"Expected shortfall, coherence, risk of non-linear positions",CVaR alongside VaR
+8,19 Feb - 25 Feb 2027,03-machine-learning,ISLR 6.1,Subset selection,"Best, forward, backward"
+8,19 Feb - 25 Feb 2027,04-deep-learning,Chollet 6,The universal ML workflow,End-to-end example
+9,26 Feb - 4 Mar 2027,01-econometrics,"Wooldridge/Heiss 5, 8.2","OLS asymptotics: consistency, heteroskedasticity-robust standard errors",vcovHC (R) and robust covariance (statsmodels)
+9,26 Feb - 4 Mar 2027,02-quant-finance,"Hull 1-2, 5, 10; Kelliher 2.3-2.5","Forwards, futures, swaps, options payoffs",Payoff diagrams
+9,26 Feb - 4 Mar 2027,03-machine-learning,ISLR 6.2-6.4,"Ridge, lasso, PCR, PLS, high dimensions",glmnet and scikit-learn
+9,26 Feb - 4 Mar 2027,04-deep-learning,Chollet 7.1-7.2,Functional API and subclassing,Rebuild an earlier model
+10,5 Mar - 11 Mar 2027,01-econometrics,Gujarati 9; Wooldridge/Heiss 7,"Dummy variables, ANOVA and ANCOVA models, interactions",Difference-in-means and interaction regressions
+10,5 Mar - 11 Mar 2027,02-quant-finance,Hull 13; Shreve I 1-3; Kelliher 3.3,Binomial option pricing and no-arbitrage,Cox-Ross-Rubinstein pricer
+10,5 Mar - 11 Mar 2027,03-machine-learning,ESL 3-4,"Mathematics of ridge, lasso, linear classifiers",Derive ridge and verify
+10,5 Mar - 11 Mar 2027,04-deep-learning,Chollet 7.3-7.4,"Callbacks, TensorBoard, custom loops",EarlyStopping and checkpoints
+11,12 Mar - 18 Mar 2027,01-econometrics,"Gujarati 10, 13; Wooldridge/Heiss 9","Multicollinearity, model misspecification, specification tests","RESET test, VIF diagnostics"
+11,12 Mar - 18 Mar 2027,02-quant-finance,Shreve II 3.2; Hull 13,From discrete to continuous time,Show binomial convergence to Black-Scholes
+11,12 Mar - 18 Mar 2027,03-machine-learning,Geron 1-2,The ML project checklist and pipelines,scikit-learn Pipeline
+11,12 Mar - 18 Mar 2027,04-deep-learning,Goodfellow 6,"Feedforward nets, universal approximation, backprop",Backprop without autodiff
+12,19 Mar - 25 Mar 2027,01-econometrics,Gujarati 11; Wooldridge/Heiss 8,"Heteroskedasticity: Breusch-Pagan, White, correction",BP and White tests; WLS and FGLS
+12,19 Mar - 25 Mar 2027,02-quant-finance,Hilpisch Algo 4,Vectorized backtesting: moving-average strategies,SMA crossover backtest
+12,19 Mar - 25 Mar 2027,03-machine-learning,Geron 3-4,"Precision/recall, multiclass, training models",ROC and PR curves
+12,19 Mar - 25 Mar 2027,04-deep-learning,Goodfellow 7,Regularization theory,Weight decay vs early stopping
+13,26 Mar - 1 Apr 2027,01-econometrics,"Gujarati 12; Wooldridge/Heiss 10, 12",Time-series regression and autocorrelation: detection and remedies,"Durbin-Watson, Breusch-Godfrey, HAC errors"
+13,26 Mar - 1 Apr 2027,02-quant-finance,Hilpisch Algo 6,Event-based backtesting architecture,Event-driven backtester class
+13,26 Mar - 1 Apr 2027,03-machine-learning,ISLR 7.1-7.4,Polynomials and splines,Cubic splines
+13,26 Mar - 1 Apr 2027,04-deep-learning,Goodfellow 8,"SGD, momentum, Adam",Adam from scratch
+14,2 Apr - 8 Apr 2027,01-econometrics,van Buuren 1-4; ISLR 12.3,"Missing data: basic imputation, multiple imputation, machine-learning imputation",mice and missForest (R); scikit-learn imputers
+14,2 Apr - 8 Apr 2027,02-quant-finance,Kelliher 22.1-22.2,Back-testing pitfalls; stop-loss and risk overlays,Add risk overlays to the SMA strategy
+14,2 Apr - 8 Apr 2027,03-machine-learning,ISLR 7.5-7.7,Local regression and GAMs,gam and pyGAM
+14,2 Apr - 8 Apr 2027,04-deep-learning,Goodfellow 8 (cont.),Saddle points and second-order methods,Compare on a toy surface
+15,9 Apr - 15 Apr 2027,01-econometrics,"Gujarati 15; Wooldridge/Heiss 7.5, 17.1; K&Z 5","Binary outcomes: linear probability model, logit, probit, marginal effects",glm() and statsmodels Logit/Probit with margins
+15,9 Apr - 15 Apr 2027,02-quant-finance,Hilpisch PfF 15; Kelliher 22.2,"Sharpe ratio, drawdown, annualized return",Performance report function
+15,9 Apr - 15 Apr 2027,03-machine-learning,ESL 5,Basis expansions and regularization,Smoothing splines with GCV
+15,9 Apr - 15 Apr 2027,04-deep-learning,Chollet 8.1,Convolution and pooling,First CNN on MNIST
+16,16 Apr - 22 Apr 2027,01-econometrics,K&Z 5; CSPD 16,Ordinal and multinomial logit and probit,"MASS::polr, nnet::multinom; statsmodels MNLogit"
+16,16 Apr - 22 Apr 2027,02-quant-finance,Hilpisch PfF 13; Kelliher 19.1-19.3,Mean-variance portfolio theory and its weaknesses,Efficient frontier
+16,16 Apr - 22 Apr 2027,03-machine-learning,ESL 6,Kernel smoothing,Nadaraya-Watson from scratch
+16,16 Apr - 22 Apr 2027,04-deep-learning,Chollet 8.2,Convnet from scratch on small data,Data augmentation
+17,23 Apr - 29 Apr 2027,01-econometrics,"Wooldridge/Heiss 17.2, 17.4-17.5; K&Z 5","Tobit, censored and truncated regression, Heckman selection",AER::tobit; sampleSelection Heckit
+17,23 Apr - 29 Apr 2027,02-quant-finance,"Kelliher 19.2-19.3, 11.5","Optimization with constraints (long-only, sector caps)",scipy.optimize and quadprog
+17,23 Apr - 29 Apr 2027,03-machine-learning,ESL 7,"Assessment: bias-variance, AIC, BIC, MDL",Compare with cross-validation
+17,23 Apr - 29 Apr 2027,04-deep-learning,Chollet 8.3,Pretrained models and fine-tuning,Fine-tune VGG or ResNet
+18,30 Apr - 6 May 2027,01-econometrics,Wooldridge/Heiss 17.3; K&Z 5,Count data: Poisson and negative binomial regression,glm(poisson) and MASS::glm.nb
+18,30 Apr - 6 May 2027,02-quant-finance,Kelliher 19.4-19.11,"CAPM, Black-Litterman, robust, downside and risk-parity methods",Compare allocations
+18,30 Apr - 6 May 2027,03-machine-learning,ISLR 8.1,Regression and classification trees,rpart and DecisionTree
+18,30 Apr - 6 May 2027,04-deep-learning,Chollet 9.1-9.2,Image segmentation,Oxford Pets
+19,7 May - 13 May 2027,01-econometrics,Wooldridge/Heiss 15,"Instrumental variables, 2SLS, relevance, exogeneity, weak instruments","ivreg (R), linearmodels (Python); first-stage F"
+19,7 May - 13 May 2027,02-quant-finance,Kelliher 20.1; Hilpisch PfF 13,Single and multi-factor models (Fama-French),"Three-factor regression, R and Python"
+19,7 May - 13 May 2027,03-machine-learning,ISLR 8.2.1-8.2.2,Bagging and random forests,Variable importance
+19,7 May - 13 May 2027,04-deep-learning,Chollet 9.3-9.4,"Residuals, batch norm, interpreting convnets",ResNet block; Grad-CAM
+20,14 May - 20 May 2027,01-econometrics,Gujarati 18-19; Wooldridge/Heiss 16,"Simultaneous equations: simultaneity bias, identification rules",Simulate the bias of OLS; check identification
+20,14 May - 20 May 2027,02-quant-finance,Tsay 4; Kelliher 20.2,"GARCH(1,1) for volatility",rugarch and arch
+20,14 May - 20 May 2027,03-machine-learning,ISLR 8.2.3-8.2.4,Boosting and BART,"gbm, xgboost, BART"
+20,14 May - 20 May 2027,04-deep-learning,Goodfellow 9,Theory of convolution,2D convolution from scratch
+21,21 May - 27 May 2027,01-econometrics,"Gujarati 19.4, 20","Hausman simultaneity test; OLS, indirect least squares and 2SLS in systems",systemfit on a small system
+21,21 May - 27 May 2027,02-quant-finance,Tsay 4,"EGARCH, GJR-GARCH and asymmetric volatility",Compare three GARCH variants
+21,21 May - 27 May 2027,03-machine-learning,Geron 6-7,Trees and ensembles in practice,"Voting, bagging, boosting comparison"
+21,21 May - 27 May 2027,04-deep-learning,Chollet 10.1-10.2,Deep learning for time series,Jena temperature baseline
+22,28 May - 3 Jun 2027,01-econometrics,CSPD 22; Wooldridge 17 notes,"Duration analysis: hazards, Kaplan-Meier, proportional hazards, competing risks",survival and flexsurv (R); lifelines (Python)
+22,28 May - 3 Jun 2027,02-quant-finance,Shreve II 1-2; Kelliher 3.1-3.2,"Probability, filtrations, martingales",Verify the martingale property numerically
+22,28 May - 3 Jun 2027,03-machine-learning,ESL 8,"Inference and averaging, stacking",Stacking from scratch
+22,28 May - 3 Jun 2027,04-deep-learning,Chollet 10.3,"RNN, LSTM, GRU","RNN from scratch, then LSTM"
+23,4 Jun - 10 Jun 2027,01-econometrics,CSPD 14; Gourieroux & Monfort 2,GMM as a unifying framework; simulated method of moments,gmm package; SMM from scratch
+23,4 Jun - 10 Jun 2027,02-quant-finance,Shreve II 3; Kelliher 3.4,Brownian motion and quadratic variation,Simulate paths; verify quadratic variation
+23,4 Jun - 10 Jun 2027,03-machine-learning,ESL 9,"Additive models, trees, MARS",MARS with earth
+23,4 Jun - 10 Jun 2027,04-deep-learning,Chollet 10.4,"Recurrent dropout, stacking, bidirectional",Stacked LSTM
+24,11 Jun - 17 Jun 2027,01-econometrics,CSPD 12-13,"M-estimation, nonlinear least squares, MLE: efficiency and asymptotics",Custom MLE with optim(); compare with glm()
+24,11 Jun - 17 Jun 2027,02-quant-finance,Shreve II 4.2-4.3; Kelliher 3.5,The Ito integral and stochastic differential equations,Left-endpoint sums
+24,11 Jun - 17 Jun 2027,03-machine-learning,ESL 10,Boosting as forward stagewise modelling,Gradient boosting from scratch
+24,11 Jun - 17 Jun 2027,04-deep-learning,Goodfellow 10,Sequence theory and vanishing gradients,Measure gradients by sequence length
+25,18 Jun - 24 Jun 2027,01-econometrics,CSPD 12.10; Li & Racine 2,Quantile regression; nonparametric and semiparametric regression,"quantreg, np (R); QuantReg (Python)"
+25,18 Jun - 24 Jun 2027,02-quant-finance,Shreve II 4.4; Kelliher 3.6,Ito's formula and applications,Verify for geometric Brownian motion
+25,18 Jun - 24 Jun 2027,03-machine-learning,ISLR 9.1-9.3,Support vector classifiers,e1071 and SVC
+25,18 Jun - 24 Jun 2027,04-deep-learning,Goodfellow 11,Practical methodology and debugging,Fix a broken model
+27,2 Jul - 8 Jul 2027,01-econometrics,Gujarati 21; S&S 1; Wooldridge 11,"Stationarity, white noise, random walk, trend vs difference stationary, integration",Simulate and compare ACFs
+27,2 Jul - 8 Jul 2027,02-quant-finance,"Shreve II 4.5, 6; Kelliher 3.7",Black-Scholes-Merton PDE; link between SDEs and PDEs,Finite-difference solution
+27,2 Jul - 8 Jul 2027,03-machine-learning,ISLR 9.4-9.5,"Non-linear kernels, multiclass SVM",Kernel comparison
+27,2 Jul - 8 Jul 2027,04-deep-learning,Chollet 11.1-11.3,Text preparation: bags and sequences,Text vectorization
+28,9 Jul - 15 Jul 2027,01-econometrics,S&S 2,"Time-series regression, exploratory analysis, detrending, differencing, smoothing",astsa data; kernel and loess smoothers
+28,9 Jul - 15 Jul 2027,02-quant-finance,Hull 14-15; Kelliher 10.1,Black-Scholes-Merton formula: intuition and closed form,Closed-form pricer and Greeks
+28,9 Jul - 15 Jul 2027,03-machine-learning,Geron 5,SVMs in practice and tuning,GridSearchCV
+28,9 Jul - 15 Jul 2027,04-deep-learning,Chollet 11.4,Transformer and self-attention,Attention from scratch
+29,16 Jul - 22 Jul 2027,01-econometrics,"FPP3 5, 8","Forecasting basics: naive, SES, Holt, Holt-Winters, ETS",fable or forecast (R); statsmodels ETS
+29,16 Jul - 22 Jul 2027,02-quant-finance,Shreve II 5; Kelliher 3.8,"Risk-neutral pricing, Girsanov, fundamental theorems",Check no-arbitrage in a simple market
+29,16 Jul - 22 Jul 2027,03-machine-learning,ESL 12,The SVM dual problem,Solve with quadratic programming
+29,16 Jul - 22 Jul 2027,04-deep-learning,Goodfellow lens; Vaswani et al. (2017),Query-key-value and multi-head attention,Multi-head vs Keras layer
+30,23 Jul - 29 Jul 2027,01-econometrics,S&S 3; FPP3 9,ARMA and ARIMA identification (Box-Jenkins),sarima(); ACF/PACF model selection
+30,23 Jul - 29 Jul 2027,02-quant-finance,Hilpisch PfF 12; Kelliher 12.2,Monte Carlo simulation of GBM,Price a European call
+30,23 Jul - 29 Jul 2027,03-machine-learning,ISLR 11,Survival and censored data as learning,Cox model
+30,23 Jul - 29 Jul 2027,04-deep-learning,Chollet 11.5,Sequence-to-sequence Transformers,Translation model
+31,30 Jul - 5 Aug 2027,01-econometrics,S&S 3; FPP3 9,"ARIMA estimation, diagnostics, seasonal ARIMA, forecasting",Fit and forecast with prediction intervals
+31,30 Jul - 5 Aug 2027,02-quant-finance,Kelliher 12.2,Variance reduction: antithetic and control variates,Upgrade the Monte Carlo pricer
+31,30 Jul - 5 Aug 2027,03-machine-learning,ISLR 12.1-12.2,Principal component analysis,"prcomp, PCA, biplot"
+31,30 Jul - 5 Aug 2027,04-deep-learning,Chollet 12.1,Text generation,Temperature sampling
+32,6 Aug - 12 Aug 2027,01-econometrics,"FPP3 10, 12.1; FPP2 11.1","Dynamic regression, dynamic harmonic regression, TBATS",fourier() terms; tbats()
+32,6 Aug - 12 Aug 2027,02-quant-finance,"Hull 20; Kelliher 11.4, 11.6","Implied volatility, smile and surface",Root-finding solver; plot the smile
+32,6 Aug - 12 Aug 2027,03-machine-learning,ISLR 12.3,Missing values and matrix completion,Iterative SVD imputation
+32,6 Aug - 12 Aug 2027,04-deep-learning,Chollet 10; Hyndman (FPP3 5.8),LSTM vs ARIMA on macro series,Forecast accuracy comparison
+33,13 Aug - 19 Aug 2027,01-econometrics,Wooldridge 18.2-18.3; S&S 5.2,"Spurious regression and unit root tests (DF, ADF)",Monte Carlo; adf.test and adfuller
+33,13 Aug - 19 Aug 2027,02-quant-finance,Hull 19; Kelliher 13; Hilpisch DA 13,Greeks and hedging in practice,Greeks surfaces; delta-hedge simulation
+33,13 Aug - 19 Aug 2027,03-machine-learning,ISLR 12.4,K-means and hierarchical clustering,Clustering in both languages
+33,13 Aug - 19 Aug 2027,04-deep-learning,Chollet 12.2-12.3,DeepDream and neural style transfer,Style transfer
+34,20 Aug - 26 Aug 2027,01-econometrics,Enders 6; Wooldridge 18.4,"Cointegration, Engle-Granger method, error correction model",urca (R); statsmodels coint
+34,20 Aug - 26 Aug 2027,02-quant-finance,Shreve II 8; Hilpisch DA 7,"American options: optimal stopping, Longstaff-Schwartz",LSM American put
+34,20 Aug - 26 Aug 2027,03-machine-learning,Geron 8,"Kernel PCA, manifold methods, t-SNE",Visualize high-dimensional data
+34,20 Aug - 26 Aug 2027,04-deep-learning,Goodfellow 13,Linear factor models,PCA vs factor analysis
+35,27 Aug - 2 Sep 2027,01-econometrics,Gujarati 17; Pesaran et al. (2001),"Distributed lags, ARDL, bounds test, ARDL error correction form",ARDL package (R); statsmodels ARDL
+35,27 Aug - 2 Sep 2027,02-quant-finance,Hull 26; Shreve II 7; Kelliher 12,"Exotics: barrier, Asian, lookback",Barrier option by Monte Carlo and PDE
+35,27 Aug - 2 Sep 2027,03-machine-learning,Geron 9,DBSCAN and Gaussian mixtures,Non-convex clusters
+35,27 Aug - 2 Sep 2027,04-deep-learning,Goodfellow 14,"Autoencoders: sparse, denoising",Compare three variants
+36,3 Sep - 9 Sep 2027,01-econometrics,Enders 5; K&Z 6,"VAR: estimation, forecasting, impulse responses, Granger causality",vars (R); statsmodels VAR
+36,3 Sep - 9 Sep 2027,02-quant-finance,Hilpisch DA 6; Kelliher 11.1-11.3,Quadrature and Fourier (Carr-Madan) pricing,FFT pricer
+36,3 Sep - 9 Sep 2027,03-machine-learning,ESL 13,Prototypes and nearest neighbours,K-means as vector quantization
+36,3 Sep - 9 Sep 2027,04-deep-learning,Chollet 12.4,Variational autoencoders,VAE on MNIST
+37,10 Sep - 16 Sep 2027,01-econometrics,Enders 6; Gujarati 22,Johansen test and VECM,ca.jo() and vec2var; VECM (Python)
+37,10 Sep - 16 Sep 2027,02-quant-finance,Hilpisch DA 9-10; Kelliher 10.2,Heston stochastic volatility,Heston simulation and Fourier price
+37,10 Sep - 16 Sep 2027,03-machine-learning,ESL 14,"Association rules, self-organizing maps",Apriori from scratch
+37,10 Sep - 16 Sep 2027,04-deep-learning,Chollet 12.5,Generative adversarial networks,DCGAN
+38,17 Sep - 23 Sep 2027,01-econometrics,Tsay 4; Enders 3,"ARCH, ARCH-M, GARCH, GARCH-M, IGARCH, TGARCH, EGARCH",rugarch (R); arch (Python)
+38,17 Sep - 23 Sep 2027,02-quant-finance,Hilpisch DA 11; Kelliher 11.5-11.6,Calibration to market option prices,Least-squares calibration
+38,17 Sep - 23 Sep 2027,03-machine-learning,ESL 11,Neural networks: the statistical view,Matrix-form backprop
+38,17 Sep - 23 Sep 2027,04-deep-learning,Ho et al. (2020); Geron 17,Diffusion models: the idea,Toy 2D diffusion
+39,24 Sep - 30 Sep 2027,01-econometrics,"Tsay, Financial Time Series 10","Multivariate GARCH: BEKK, CCC, DCC",rmgarch and BEKKs packages
+39,24 Sep - 30 Sep 2027,02-quant-finance,Hilpisch DA 8-9; Kelliher 10.3,Jump diffusion: Merton and Bates,"Simulate, price and calibrate"
+39,24 Sep - 30 Sep 2027,03-machine-learning,ISLR 10.1-10.3,Neural networks and CNNs,torch (R) and Keras
+39,24 Sep - 30 Sep 2027,04-deep-learning,Ho et al. (2020),Forward and reverse diffusion on images,Small image diffusion
+40,1 Oct - 7 Oct 2027,01-econometrics,Enders 7; van Dijk et al. (2002),"TAR, STAR, LSTAR, ESTAR, smooth-transition error correction",tsDyn; STECM by nonlinear least squares
+40,1 Oct - 7 Oct 2027,02-quant-finance,"Kelliher 10.4-10.6, 14",Local and stochastic-local volatility; risk-neutral densities,Breeden-Litzenberger density
+40,1 Oct - 7 Oct 2027,03-machine-learning,ISLR 10.4-10.8,"Documents, RNNs, fitting, double descent",Reproduce double descent
+40,1 Oct - 7 Oct 2027,04-deep-learning,Goodfellow 15-16,"Representation learning, probabilistic models",Simple graphical model
+41,8 Oct - 14 Oct 2027,01-econometrics,Enders 7; Hamilton 22,Markov switching (regime-switching) models,MSwM (R); MarkovRegression (Python)
+41,8 Oct - 14 Oct 2027,02-quant-finance,Hull 4; Kelliher 15.1-15.6,"Yield curves, discounting, duration, convexity, inflation assets",Bootstrap a zero curve
+41,8 Oct - 14 Oct 2027,03-machine-learning,Geron 10-11,"Neural nets with Keras, training deep nets",Dense network pipeline
+41,8 Oct - 14 Oct 2027,04-deep-learning,Goodfellow 17-18,"Monte Carlo methods, partition function",Metropolis-Hastings
+42,15 Oct - 21 Oct 2027,01-econometrics,Durbin & Koopman 1-4; S&S 6,"State-space models, local level and trend, the Kalman filter",Code the recursions; compare with KFAS
+42,15 Oct - 21 Oct 2027,02-quant-finance,Hull 29; Kelliher 15.7-15.11,"Caps, floors, swaptions; short and forward rate models",Price a cap with the Black model
+42,15 Oct - 21 Oct 2027,03-machine-learning,Geron 12-13,"Custom TensorFlow training, data loading","GradientTape loop, tf.data"
+42,15 Oct - 21 Oct 2027,04-deep-learning,Goodfellow 19,Approximate and variational inference,Variational inference from scratch
+43,22 Oct - 28 Oct 2027,01-econometrics,"Durbin & Koopman 4, 7; S&S 6","Smoothing, ML estimation of variances, EM algorithm",Fixed-interval smoother; EM for local level
+43,22 Oct - 28 Oct 2027,02-quant-finance,Hull 24; Kelliher 16.1-16.3,"Default risk, hazard rates, structural models",Merton credit model
+43,22 Oct - 28 Oct 2027,03-machine-learning,Geron 14-15,Vision and sequence processing,CNN-RNN hybrid
+43,22 Oct - 28 Oct 2027,04-deep-learning,Goodfellow 20,Deep generative models,Compare likelihood-based models
+44,29 Oct - 4 Nov 2027,01-econometrics,S&S 4,"Spectral analysis: periodogram, tapering, spectral estimation",Periodogram and multitaper estimates
+44,29 Oct - 4 Nov 2027,02-quant-finance,Hull 25; Kelliher 16.4-16.10,"CDS, survival curves, default correlation, CDOs",CDS pricer; Gaussian copula
+44,29 Oct - 4 Nov 2027,03-machine-learning,Geron 16,NLP with attention,Text classification pipeline
+44,29 Oct - 4 Nov 2027,04-deep-learning,Chollet 13.1,Hyperparameter tuning and ensembling,KerasTuner; ensemble three models
+45,5 Nov - 11 Nov 2027,01-econometrics,Durbin & Koopman 9-10,Non-Gaussian and nonlinear state-space models,Extended and unscented Kalman filters
+45,5 Nov - 11 Nov 2027,02-quant-finance,Kelliher 17-18,"FX, equity and commodity markets",FX option and futures-curve analysis
+45,5 Nov - 11 Nov 2027,03-machine-learning,Geron 17,"Autoencoders, GANs, diffusion",Anomaly detection
+45,5 Nov - 11 Nov 2027,04-deep-learning,Chollet 13.2,Mixed precision and distributed training,Benchmark the speed gain
+46,12 Nov - 18 Nov 2027,01-econometrics,C&M 1-2; Wooldridge 13-14; Gujarati 16,"Panel data: pooled OLS, fixed effects (LSDV and within)",plm (R); linearmodels PanelOLS
+46,12 Nov - 18 Nov 2027,02-quant-finance,Hilpisch Algo 2-3,Trading infrastructure and data feeds,Modular data-ingestion class
+46,12 Nov - 18 Nov 2027,03-machine-learning,Geron 18,"Reinforcement learning: MDPs, Q-learning",Grid-world agent
+46,12 Nov - 18 Nov 2027,04-deep-learning,Chollet 11.4; KerasNLP docs,Fine-tuning a pretrained Transformer,Fine-tune on a new task
+47,19 Nov - 25 Nov 2027,01-econometrics,"C&M 2, 4",Random effects; Hausman and LM tests; serial correlation in panels,"phtest, plmtest, pbgtest, pwartest"
+47,19 Nov - 25 Nov 2027,02-quant-finance,Hilpisch Algo 4; Kelliher 22.3-22.4,"Momentum, statistical arbitrage, systematic options strategies",Multi-asset vectorized backtest
+47,19 Nov - 25 Nov 2027,03-machine-learning,Geron 18,"Policy gradients, actor-critic",REINFORCE
+47,19 Nov - 25 Nov 2027,04-deep-learning,Geron 18,Deep Q-networks,DQN on CartPole
+48,26 Nov - 2 Dec 2027,01-econometrics,"C&M 7, 10",Dynamic panels (Arellano-Bond GMM); spatial panel models,pgmm; splm
+48,26 Nov - 2 Dec 2027,02-quant-finance,"Hilpisch Algo 5; Kelliher 9, 23","ML trading signals, factor selection, model validation",Lasso/forest signals with time-series CV
+48,26 Nov - 2 Dec 2027,03-machine-learning,Geron 19,Serving and training at scale,Version and serve a model
+48,26 Nov - 2 Dec 2027,04-deep-learning,Geron 18; Hilpisch Algo 5-6,Reinforcement learning for trading,RL agent in your backtester
+49,3 Dec - 9 Dec 2027,01-econometrics,Gelman & Hill 11-13; Wooldridge 13,"Mixed effects (hierarchical) models; difference-in-differences, staggered adoption",lme4; DiD with fixed effects
+49,3 Dec - 9 Dec 2027,02-quant-finance,Tsay 6; Kelliher 21.6,"Realized volatility, order books, counterparty risk",Realized volatility; simulated order book
+49,3 Dec - 9 Dec 2027,03-machine-learning,"Geron 2, 19","Serialization, monitoring, data drift",joblib and a drift check
+49,3 Dec - 9 Dec 2027,04-deep-learning,"Chollet, keras and plumber docs",Deploying Keras models,Export and serve through an API
+50,10 Dec - 16 Dec 2027,01-econometrics,CSPD 21; Cattaneo et al. (RD),"Potential outcomes, ATE and ATT, matching, regression discontinuity, LATE","MatchIt, rdrobust, ivreg"
+50,10 Dec - 16 Dec 2027,02-quant-finance,Hilpisch Algo 10; Kelliher 22.5-22.7,"Kelly sizing, costs, combining strategies",Kelly and risk-parity in the backtester
+50,10 Dec - 16 Dec 2027,03-machine-learning,"Molnar, Interpretable ML","Interpretation: SHAP, permutation importance",SHAP in R and Python
+50,10 Dec - 16 Dec 2027,04-deep-learning,Chollet 14,"Limits of deep learning, what comes next",Write your own synthesis note
+51,17 Dec - 23 Dec 2027,01-econometrics,Chernozhukov et al. (2018),Double/debiased machine learning for causal parameters,DoubleML in R and Python
+51,17 Dec - 23 Dec 2027,02-quant-finance,Hilpisch Algo 7-9,"Real-time data, paper trading, broker APIs",Paper-trading loop on a simulated feed
+51,17 Dec - 23 Dec 2027,03-machine-learning,ISLR 13,Multiple testing (useful for backtests),Bonferroni and Benjamini-Hochberg
+51,17 Dec - 23 Dec 2027,04-deep-learning,Goodfellow 12,"Applications: vision, speech, language",Small applied replication

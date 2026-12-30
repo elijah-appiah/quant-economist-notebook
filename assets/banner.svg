@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+<rect width="1200" height="360" rx="18" fill="#1F3864"/>
+<text x="600" y="92" font-size="54" font-weight="bold" fill="#fff">The Quant Economist’s Notebook</text>
+<text x="600" y="136" font-size="23" font-style="italic" fill="#D9E2F3">52 weeks · 4 disciplines · 2 languages · 2027</text>
+<rect x="60" y="180" width="255" height="70" rx="10" fill="#D9E2F3"/><text x="187" y="223" font-size="23" font-weight="bold" fill="#1F3864">Econometrics</text>
+<rect x="335" y="180" width="255" height="70" rx="10" fill="#D9F3DC"/><text x="462" y="223" font-size="23" font-weight="bold" fill="#1F3864">Quant Finance</text>
+<rect x="610" y="180" width="255" height="70" rx="10" fill="#F3D9E8"/><text x="737" y="223" font-size="23" font-weight="bold" fill="#1F3864">Machine Learning</text>
+<rect x="885" y="180" width="255" height="70" rx="10" fill="#E3D9F3"/><text x="1012" y="223" font-size="23" font-weight="bold" fill="#1F3864">Deep Learning</text>
+<text x="600" y="312" font-size="22" fill="#fff">Read → Explain → Derive → Code → Break it → Recall</text></svg>
