@@ -35,7 +35,7 @@ Status: In progress
 ---
 
 ## 5. References
-[BK1] Gujarati, D. N., & Porter, D. C. (2009). *Basic econometrics* (5th ed.). McGraw-Hill/Irwin. ucanapplym.s3.ap-south-1.amazonaws.com+1
-[BK2] Wooldridge, J. M. (2016). *Introductory econometrics: A modern approach* (6th ed.). Cengage Learning. 
-[BK3] Heiss, F. (2020). *Using R for introductory econometrics* (2nd ed.). [Independently Published]
-[BK4] Heiss, F., & Brunner, D. (2020). *Using Python for introductory econometrics* (2nd ed.). [Independently Published]
+- [BK1] Gujarati, D. N., & Porter, D. C. (2009). *Basic econometrics* (5th ed.). McGraw-Hill/Irwin.
+- [BK2] Wooldridge, J. M. (2016). *Introductory econometrics: A modern approach* (6th ed.). Cengage Learning. 
+- [BK3] Heiss, F. (2020). *Using R for introductory econometrics* (2nd ed.). [Independently Published]
+- [BK4] Heiss, F., & Brunner, D. (2020). *Using Python for introductory econometrics* (2nd ed.). [Independently Published]
