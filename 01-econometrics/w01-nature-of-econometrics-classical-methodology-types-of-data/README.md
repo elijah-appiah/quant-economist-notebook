@@ -30,7 +30,7 @@ Status: In progress
 
 ## 4. Questions for revision
 
-===
+
 
 ## 5. References
 - [BK1] Gujarati, D. N., & Porter, D. C. (2009). *Basic econometrics* (5th ed.). McGraw-Hill/Irwin.
