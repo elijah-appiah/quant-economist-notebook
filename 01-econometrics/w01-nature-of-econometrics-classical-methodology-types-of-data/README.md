@@ -8,7 +8,7 @@ Status: In progress
 
 ## 1. Readings
 | Text :|: Chapters |
-|---:|:---|
+|--- :|: ---|
 |BK1 :|: 1 |
 |BK2 :|: 1 |
 |BK3 :|: 1 |
