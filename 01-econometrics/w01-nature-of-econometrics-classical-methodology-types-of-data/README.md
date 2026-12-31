@@ -7,12 +7,12 @@ Status: In progress
 ---
 
 ## 1. Readings
-| Text | Chapters |
-|---|---|
-|BK1 | 1 |
-|BK2 | 1 |
-|BK3 | 1 |
-|BK4 | 1 |
+| Text :|: Chapters |
+|---:|:---|
+|BK1 :|: 1 |
+|BK2 :|: 1 |
+|BK3 :|: 1 |
+|BK4 :|: 1 |
 
 **Note:** The text codes **[BK1]-[BK2]** are found in the **References** section below.
 
