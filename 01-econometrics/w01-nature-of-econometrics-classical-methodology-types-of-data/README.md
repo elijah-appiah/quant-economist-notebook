@@ -1,6 +1,7 @@
 # Week 1: Nature of Econometrics, Classical Methodology, Types of Data
 
 **Dates:** January 1, 2027 --- January 7, 2027
+
 Status: In progress
 
 ---
