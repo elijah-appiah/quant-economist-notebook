@@ -15,15 +15,6 @@ Status: In progress
 **Note:** The text codes **[BK1]-[BK2]** are found in the **References** section below.
 
 
-## R and Python labs
-**Task:**
-**Files:** R script · Jupyter notebook
-- **What I did:**
-- **Data used:**
-- **Main result:**
-
-
-
 ## What I learned this week
 - Econometrics is about how to **measure** (_...metric_) economic phenomena. The tools of measurements are mainly mathematics and statistics. Therefore, Econometrics is mainly the use of mathematics and statistics to analyze economic phenomena.
 - The **_traditional or classical methodology of econometrics_** describes the general steps in conducting econometric analysis and these are:
@@ -39,6 +30,14 @@ Status: In progress
   * **Cross-section data**: data observed across individuals (people, countries, firms, etc.) at one point in time (e.g. salaries of people at a particular point in time, such as a particular year).
   * **Time series data**: data observed for an individual across different periods of time (Inflation values from the year 2000 to 2026).
   * **Panel data**: data observed for several individuals over a period of time (e.g. Inflation for countries in Africa from 2000 to 2026).
+
+
+## R and Python labs
+**Task:**
+**Files:** R script · Jupyter notebook
+- **What I did:**
+- **Data used:**
+- **Main result:**
 
 
 ## Questions for revision
