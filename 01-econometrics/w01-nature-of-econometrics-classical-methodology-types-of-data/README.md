@@ -4,19 +4,16 @@
 
 Status: In progress
 
----
-
 ## 1. Readings
-| Text :|: Chapters |
-|--- :|: ---|
-|BK1 :|: 1 |
-|BK2 :|: 1 |
-|BK3 :|: 1 |
-|BK4 :|: 1 |
+| Text | Chapters | Sections |
+|:-----|:--------:|:--------:|
+| BK1  | 1        |          |
+| BK2  | 1        |          |
+| BK3  | 1        |          |
+| BK4  | 1        |          |
 
 **Note:** The text codes **[BK1]-[BK2]** are found in the **References** section below.
 
----
 
 ## 2. R and Python labs
 **Task:**
@@ -25,15 +22,15 @@ Status: In progress
 - **Data used:**
 - **Main result:**
 
----
+
 
 ## 3. What I learned this week
 
----
+
 
 ## 4. Questions for revision
 
----
+===
 
 ## 5. References
 - [BK1] Gujarati, D. N., & Porter, D. C. (2009). *Basic econometrics* (5th ed.). McGraw-Hill/Irwin.
