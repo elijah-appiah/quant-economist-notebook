@@ -37,6 +37,8 @@ Status: In progress
   * __Futures data__: data for futures with different expiry. Some futures have underlying that can be traded, and other futures have underlying that cannot be traded (such as volatility index, VIX).
   * __Options data__: data for derivatives or assets with different strikes and maturities.
   * __Fixed Income data__: the world of fixed income can be categorized mainly into two: interest rate markets and credit markets. So, in the interest rate markets, we can use the data to plot the yield curve which gives a representation for yields of different instruments such as bonds or swaps. For the credit markets, the interest lies in visualizing credit default curve which would give an idea of the probability that a firm will default.
+- Some common financial data sources include **Yahoo Finance**, **Ken French's website**, **FRED**, **OptionMetrics**, among others.
+
 
 > [!NOTE]
 > To ensure that my studies and notes reflect my own understanding and effort, I will do my best to write the R and Python code and prepare the accompanying notes independently, without relying on AI. I will use AI only on rare occasions, such as to improve the clarity of my own writing or to seek suggestions for suitable plot colors when creating visualizations.
