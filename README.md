@@ -127,6 +127,10 @@ Start from your problem. Links appear as lessons are published.
 
 ⬜ not started · 🟡 in progress · ✅ done
 
+> [!NOTE]
+> To ensure that my studies and notes reflect my own understanding and effort, I will do my best to write the R and Python code and prepare the accompanying notes independently, without relying on AI. I will use AI only on rare occasions, such as to improve the clarity of my own writing or to seek suggestions for suitable plot colors when creating visualizations.
+
+
 <details>
 <summary><b>Open the 52-week board</b></summary>
 
