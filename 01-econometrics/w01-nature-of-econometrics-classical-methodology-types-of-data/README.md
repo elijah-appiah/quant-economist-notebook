@@ -31,6 +31,8 @@ Status: In progress
   * **Time series data**: data observed for an individual across different periods of time (Inflation values from the year 2000 to 2026).
   * **Panel data**: data observed for several individuals over a period of time (e.g. Inflation for countries in Africa from 2000 to 2026).
 
+> [!NOTE]
+> To ensure that my studies and notes reflect my own understanding and effort, I will do my best to write the R and Python code and prepare the accompanying notes independently, without relying on AI. I will use AI only on rare occasions, such as to improve the clarity of my own writing or to seek suggestions for suitable plot colors when creating visualizations.
 
 ## R and Python labs
 **Task:**
