@@ -36,7 +36,7 @@ Status: In progress
 **Task:**
 **Files:** R script · Jupyter notebook
 - **What I did:** I demonstrated how to import and export datasets in R and Python and how to visualize cross-sectional, time-series, and panel data.
-  * Cross-section data: I loaded the `wage` dataset from the `wooldridge` package in R. I created a histogram to examine the distribution of the wage variable and a scatter plot to visualize the relationship between `wage` and `educ` (years of education). I then exported the dataset to Excel, imported it into Python, and reproduced the same visualizations.
+  * Cross-section data: I loaded the `wage1` dataset from the `wooldridge` package in R. I created a histogram to examine the distribution of the wage variable and a scatter plot to visualize the relationship between `wage` and `educ` (years of education). I then exported the dataset to Excel, imported it into Python, and reproduced the same visualizations.
   * Time series: I obtained annual GDP growth data of Ghana from the World Development Indicators (WDI) database and created a time-series plot covering 1993–2025, corresponding to the period beginning with Ghana's Fourth Republic in order to show the growth trajectory of the country after the third republic's transition from miltary rule to civilian rule.
   * Panel data:  I obtained annual data from WDI for selected West African countries covering 1990–2025 and created time-series plots to compare GDP growth patterns across countries over time. This introduced the structure of panel data, combining cross-sectional units (countries) and a time dimension (years).
 
